@@ -1,0 +1,4 @@
+# The web version is plain HTML/CSS/JS with no build step, so there is no build command.
+# The Gradle files at the repository root only build the Android APK.
+[build]
+  publish = "app/src/main/assets"
